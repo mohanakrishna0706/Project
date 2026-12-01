@@ -1,7 +1,3 @@
-README — Isothermal Reactor Comparison Simulator (reactor.py)
-
-Project Title
-
 Isothermal Reactor Comparison: PFR vs. CSTR Conversion Analysis
 
 Overview
